@@ -6,7 +6,7 @@ If you're on good network then use it **synchronously** as following...
 LatLng latlng = new Geocoder().execute("New Delhi, India").get();
 ```
 
-If you want to Geocode address **asynchronously**, just pass your address to `execute()` method, it will publish result in `onRequestCompleted()`.
+Or use it asynchronously, by just passing a GeocodingListener to it, it will publish result in onRequestCompleted().
 
 ```java
 Geocoder geocoder = new Geocoder();
