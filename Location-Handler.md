@@ -72,7 +72,7 @@ locationHandler = new LocationHandler(this)
 ```
 
 ### Stop location updates
-In the end, don't forget to stop location updates using stop() method.
+To stop location updates, simply call stop() method of `LocationHandler` class.
 ```java
 if (locationHandler != null) {
     locationHandler.stop();
