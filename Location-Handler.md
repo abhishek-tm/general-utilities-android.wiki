@@ -71,6 +71,8 @@ locationHandler = new LocationHandler(this)
     }).start();
 ```
 
+### Stop updated
+
 In the end, don't forget to stop location updates using stop() method.
 ```java
 if (locationHandler != null) {
