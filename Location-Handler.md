@@ -1,7 +1,7 @@
 Using Google's Fused location API, get the best known location of the device in simple steps with default configuration.
 
 ```java
-new LocationHandler(this)
+locationHandler = new LocationHandler(this)
     .setLocationListener(new LocationListener() {
     @Override
     public void onLocationChanged(Location location) {
@@ -71,8 +71,7 @@ locationHandler = new LocationHandler(this)
     }).start();
 ```
 
-### Stop updated
-
+### Stop location updates
 In the end, don't forget to stop location updates using stop() method.
 ```java
 if (locationHandler != null) {
@@ -80,4 +79,6 @@ if (locationHandler != null) {
 }
 ```
 
-This strategy of location handling is tested for some specific objectives. In-spite of this, any suggestions and improvements are welcome.
+
+<br/>
+> This strategy of location handling is tested for some specific objectives. In-spite of this, any suggestions and improvements are welcome.
