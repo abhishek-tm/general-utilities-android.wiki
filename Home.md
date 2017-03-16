@@ -4,13 +4,13 @@ Examples of these include Search, Gmail, Translate or Google Maps. Third-party a
 
 In this module, we've included following APIs...
 
-* [Geo Coding] (https://developers.google.com/maps/documentation/geocoding/intro#BYB)
-* [Reverse Geo Coding] (https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding)
-* [Places API] (https://developers.google.com/places/)
-* [Directions API] (https://developers.google.com/maps/documentation/directions/start)
-* [Distance Matrix API] (https://developers.google.com/maps/documentation/distance-matrix/intro#Introduction)
-* [Fused Location Provider Api] (https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderApi#top_of_page)
-* [Google Analytics] (https://developers.google.com/analytics/devguides/collection/android/v4/#set-up-your-project)
+* [Geo Coding](https://developers.google.com/maps/documentation/geocoding/intro#BYB)
+* [Reverse Geo Coding](https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding)
+* [Places API](https://developers.google.com/places/)
+* [Directions API](https://developers.google.com/maps/documentation/directions/start)
+* [Distance Matrix API](https://developers.google.com/maps/documentation/distance-matrix/intro#Introduction)
+* [Fused Location Provider Api](https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderApi#top_of_page)
+* [Google Analytics](https://developers.google.com/analytics/devguides/collection/android/v4/#set-up-your-project)
 * And some other features.
 
 In the wiki section, usage of each service has been described in detail.
