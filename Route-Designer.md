@@ -5,3 +5,27 @@ new RouteDesigner(this, map)
     .setDestination(new LatLng(26.449743, 74.704028))
     .design();
 ```
+
+But if you want to customise route, use following parameters...
+* **Mode :** 
+When you calculate directions, you may specify the [transportation mode](https://developers.google.com/maps/documentation/directions/intro#TravelModes) to use. By default, directions are calculated as driving directions.
+
+* **Sensor :**
+The Google Maps API previously required that you include the sensor parameter to indicate whether your application used a sensor to determine the user's location. This parameter is no longer required.
+
+* **Alternatives :**
+If set to true, specifies that the Directions service may provide more than one route alternative in the response. Note that providing route alternatives may increase the response time from the server.
+
+* **Base Layer :**
+There are two polylines on the map to make emboss effect, It is one of them. This Polyline will be in bottom.
+
+* **Upper Layer :**
+As you know there are two polylines on the map to make emboss effect, It's second. This Polyline will be on top of bottom layer.
+
+* **Auto Zoom :**
+If this bit will be true then Map camera will be zoom over there automatically.
+
+* **Route Designer Listener :**
+This will publish results to your app module. Just pass an implemented version of this listener(interface) in this class and results will be in your hand.
+
+For more detail about directions api, visit https://developers.google.com/maps/documentation/directions/start
