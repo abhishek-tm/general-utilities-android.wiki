@@ -30,6 +30,7 @@ The Google Places API previously required that you include the sensor parameter 
 * **Rank By :**
 Specifies the order in which results are listed. Possible values are…
      1. **prominence (default) :** This option sorts results based on their importance. Ranking will favor prominent places within the specified area. Prominence can be affected by a place's ranking in Google's index, global popularity, and other factors.
+
      2. **distance :** This option biases search results in ascending order by their distance from the specified location. When distance is specified, one or more of keyword, name, or type is required.
 
 For more detail about Places API, please visit https://developers.google.com/places/.
