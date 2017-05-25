@@ -23,8 +23,10 @@ Above you can see the most general usage of Place Explorer. Here you can also cu
 
 * **Radius :**
 Defines the distance (in meters) within which to return place results. The maximum allowed radius is 50 000 meters. Note that radius must not be included if rankby=distance (described under Optional parameters below) is specified.
+
 * **Sensor :**
 The Google Places API previously required that you include the sensor parameter to indicate whether your application used a sensor to determine the user's location. This parameter is no longer required.
+
 * **Rank By :**
 Specifies the order in which results are listed. Possible values are…
      1. **prominence (default) :** This option sorts results based on their importance. Ranking will favor prominent places within the specified area. Prominence can be affected by a place's ranking in Google's index, global popularity, and other factors.
