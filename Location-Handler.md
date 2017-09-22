@@ -81,4 +81,5 @@ if (locationHandler != null) {
 
 
 <br/>
+
 > This strategy of location handling is tested for some specific objectives. In-spite of this, any suggestions and improvements are welcome.
